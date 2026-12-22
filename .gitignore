@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Model checkpoints & temporary renders
+checkpoints/
+*.zip
+*.pt
+*.pth
+*.pkl
+*.mp4
+
+# OS / IDE
+.DS_Store
+Thumbs.db
